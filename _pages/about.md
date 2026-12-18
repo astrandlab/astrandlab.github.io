@@ -93,7 +93,7 @@ Previous PhD students:
     </div>
     
     <div style="font-size:12px; text-align:justify; margin-top:4px; color:#57606a;">
-Joana is a PhD student in the Neuroengineering group at MDU. She received her Master's degree in Bioengineering-Biomedical Engineering from the Faculty of Engineering of the University of Porto in 2018. She previously worked as an Engineering consultant and then as a Research Engineer in the same Neuroengineering group. Her research in this group focuses on extracting cognitive information from brain activity and pupillometry using EEG and real-time Neurofeedback. She investigates the neural mechanisms behind BCI inefficiency, seeking to understand why Neurofeedback-based regulation succeeds in some individuals but not others, with the longer-term goal of informing more effective cognitive rehabilitation strategies. 
+Joana defended her PhD in the Neuroengineering at MDU in December 2026. She received her Master's degree in Bioengineering-Biomedical Engineering from the Faculty of Engineering of the University of Porto in 2018. She previously worked as an Engineering consultant and then as a Research Engineer in the same Neuroengineering group. Her research in this group focuses on extracting cognitive information from brain activity and pupillometry using EEG and real-time Neurofeedback. She investigates the neural mechanisms behind BCI inefficiency, seeking to understand why Neurofeedback-based regulation succeeds in some individuals but not others, with the longer-term goal of informing more effective cognitive rehabilitation strategies. 
     </div>
   </div>
 </div>
