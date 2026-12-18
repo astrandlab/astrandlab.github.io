@@ -4,7 +4,7 @@ date: 2026-12-17
 layout: single
 ---
 
-On 17 December, Joana Silva successfully defended her PhD thesis at Mälardalen University. Joana presented her research with great confidence and a smile, and answered the opponent's and committee's questions with clarity and enthusiasm, making it an inspiring day for everyone present.
+On 17 December, Joana Silva successfully defended her PhD thesis entitled "Learning neural self-regulation through neurofeedback - Challenging the notion of non-learners" at Mälardalen University. Joana presented her research with great confidence and a smile, and answered the opponent's and committee's questions with clarity and enthusiasm. We are now looking forward to see what comes next for Joana!
 
 **Opponent:** Carolina Bergeling, Blekinge Institute of Technology
 
@@ -13,4 +13,4 @@ On 17 December, Joana Silva successfully defended her PhD thesis at Mälardalen 
 * Patrícia Figueiredo, University of Lisbon
 * Tomas Ros, University of Geneva
 
-Congratulations, Dr. Silva! We are very proud of you.
+Congratulations, Dr. Silva! We are very proud of you. And also many thanks to the opponent and grading committee for reviewing and providing such constructive feedback!
