@@ -18,5 +18,14 @@ intro:
 
 Our research focuses on improving health through enhancing brain function. Our mission is to enable brain-machine communication, promote brain plasticity and, provide targeted and beneficial neurotechnology. 
 
-[Site under construction...]
+## News
 
+<ul style="list-style:none; padding-left:0;">
+{% for post in site.posts limit:5 %}
+  <li style="margin-bottom:12px;">
+    <strong>{{ post.date | date: "%-d %B %Y" }}</strong> –
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    {% if post.excerpt %}<div style="font-size:14px; color:#57606a;">{{ post.excerpt | strip_html | truncatewords: 30 }}</div>{% endif %}
+  </li>
+{% endfor %}
+</ul>
