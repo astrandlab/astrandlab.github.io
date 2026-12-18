@@ -14,7 +14,7 @@ layout: single
     </div>
 
     <div style="font-size:12px; text-align:justify; margin-top:4px; color:#57606a;">
-Elaine Astrand leads the Neuroengineering group at Mälardalen University. Her research combines neuroscience and engineering to understand and support how the brain learns. She began in systems neuroscience, decoding spatial attention and working memory from neuronal populations in the macaque prefrontal cortex, before moving to human EEG and brain–computer interfaces. Her group now develops real-time EEG neurofeedback and motor imagery–based BCI systems for stroke rehabilitation, and studies why neural self-regulation succeeds in some people but not in others. She supervises PhD, Master's and Bachelor's students and collaborates with clinical partners in stroke rehabilitation.
+Elaine Astrand leads the Neuroengineering group at Mälardalen University. Her research combines neuroscience and engineering to understand and support how the brain learns. She began in systems neuroscience, decoding spatial attention and working memory from neuronal populations in the macaque prefrontal cortex, before moving to human EEG and brain–computer interfaces. Her group now develops real-time EEG and fMRI neurofeedback and motor imagery–based BCI systems for stroke rehabilitation, and studies why neural self-regulation succeeds in some people but not in others. She supervises PhD, Master's and Bachelor's students and collaborates with clinical partners in stroke rehabilitation.
     </div>
   </div>
 </div>
@@ -55,10 +55,18 @@ He supervises Bachelor's and Master's thesis projects in these areas and often c
 
 Postdocs:
 <div style="display:flex; align-items:center; gap:12px; margin:8px 0 16px;">
-  <img src="/assets/images/Gabriele_Varisco.jpg" 
+  <img src="/assets/images/Gabriele_Varisco.jpeg" 
     alt="Portrait of Gabriele Varisco" 
     style="width:72px; height:72px; object-fit:cover; border-radius:50%; box-shadow:0 0 0 1px #ddd;">
-  Gabriele Varisco, PhD
+  <div>
+    <div>
+      Gabriele Varisco, PhD
+    </div>
+
+    <div style="font-size:12px; text-align:justify; margin-top:4px; color:#57606a;">
+Gabriele Varisco is a biomedical engineer with a PhD and international experience in healthcare, research, and medical technology. He is experienced in collaborating with clinicians, supporting healthcare innovation, and working across multidisciplinary environments to improve patient care.
+    </div>
+  </div>
 </div>
 
 PhD students:
